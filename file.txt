@@ -1,2 +1,0 @@
-echo "Hii I am Nandini"
-I am From Solapur
